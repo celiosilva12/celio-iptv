@@ -1,25 +1,33 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Célio IPTV - Filmes, Séries e Canais</title>
+<title>Célio IPTV</title>
+
 <style>
-body{margin:0;font-family:Arial,sans-serif;background:#0a0a0a;color:#fff;text-align:center}
-header{padding:50px 20px;background:linear-gradient(180deg,#e60000,#7a0000)}
-h1{font-size:38px;margin:0}
-p{color:#ddd;font-size:17px;line-height:1.5}
-.btn{display:inline-block;margin-top:20px;padding:15px 25px;background:#25D366;color:#fff;text-decoration:none;font-weight:bold;border-radius:30px;font-size:18px}
+body{margin:0;font-family:Arial;background:#0a0a0a;color:white;text-align:center}
+header{padding:35px 15px;background:linear-gradient(180deg,#e60000,#7a0000)}
+h1{font-size:32px}
 .card{background:#1a1a1a;margin:15px;padding:20px;border-radius:15px}
 .preco{font-size:28px;color:#00ff88;font-weight:bold}
-footer{padding:20px;color:#888;font-size:13px}
+.btn{display:inline-block;padding:13px;background:#25D366;color:white;text-decoration:none;border-radius:25px;font-weight:bold}
+section{background:#171717;margin:15px;padding:20px;border-radius:15px}
+button{cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.filme{background:#292929;padding:10px;border-radius:12px}
+.filme img{width:100%;height:150px;object-fit:cover;border-radius:8px}
+.player{width:100%;aspect-ratio:16/9;border:0;border-radius:10px}
+footer{padding:20px;color:#888}
 </style>
 </head>
+
 <body>
 
 <header>
 <h1>CÉLIO IPTV</h1>
-<p>Filmes, séries e canais com qualidade e sem travamento.</p>
+<p>Filmes, séries e canais com qualidade.</p>
 <a class="btn" href="https://wa.me/5511916937716">CHAMAR NO WHATSAPP</a>
 <p>Teste grátis disponível</p>
 </header>
@@ -27,183 +35,135 @@ footer{padding:20px;color:#888;font-size:13px}
 <div class="card">
 <h2>PLANO MENSAL</h2>
 <p class="preco">R$ 29,90 / mês</p>
-<p>Qualidade HD / Full HD<br>Suporte rápido<br>Funciona na TV, celular e PC</p>
+<p>HD / Full HD<br>Suporte rápido<br>TV, celular e PC</p>
 <a class="btn" href="https://wa.me/5511916937716">ASSINAR AGORA</a>
 </div>
 
 <div class="card">
 <h2>PLANO TRIMESTRAL</h2>
 <p class="preco">R$ 74,90 / 3 meses</p>
-<p>Qualidade HD / Full HD<br>Suporte rápido<br>Funciona na TV, celular e PC</p>
+<p>HD / Full HD<br>Suporte rápido<br>TV, celular e PC</p>
 <a class="btn" href="https://wa.me/5511916937716">ASSINAR AGORA</a>
 </div>
 
 <div class="card">
 <h2>PLANO ANUAL</h2>
 <p class="preco">R$ 249,90 / ano</p>
-<p>Qualidade HD / Full HD<br>Suporte rápido<br>Funciona na TV, celular e PC</p>
+<p>HD / Full HD<br>Suporte rápido<br>TV, celular e PC</p>
 <a class="btn" href="https://wa.me/5511916937716">ASSINAR AGORA</a>
 </div>
 
-<footer>© 2026 Célio IPTV - Todos os direitos reservados</footer>
-
-<section style="background:#171717;color:white;padding:20px;margin:15px;border-radius:12px">
-  <h2>📺 TV CÂMARA AO VIVO</h2>
-  <div style="width:100%;aspect-ratio:16/9">
-    <iframe
-      src="https://www.camara.leg.br/tv/aovivo/embed"
-      style="width:100%;height:100%;border:0"
-      allowfullscreen
-      title="TV Câmara ao vivo">
-    </iframe>
-  </div>
+<!-- TV CÂMARA -->
+<section>
+<h2>📺 TV CÂMARA AO VIVO</h2>
+<iframe class="player"
+src="https://www.camara.leg.br/tv/aovivo/embed"
+allowfullscreen
+title="TV Câmara">
+</iframe>
 </section>
 
-<section style="background:#171717;color:white;padding:20px;margin:15px;border-radius:15px;text-align:center">
+<!-- TV KIDMAIS -->
+<section>
+<h2>📺 TV KIDMAIS AO VIVO</h2>
 
-<h2>📺 TV KIDMAIS</h2>
+<iframe class="player"
+src="https://playerv.transmissaodigital.com/videojsnovo/tvkidmais/3/true/true/VTNSdGRqRXVkSEpoYm5OdGFYTnpZVzlrYVdkcGRHRnNMbU52YlE9PSta/16:9//nao"
+allowfullscreen
+title="TV KidMais">
+</iframe>
 
-<a href="https://tvkidmais.com/" target="_blank"
-style="display:block;background:#00cc66;color:white;padding:12px;border-radius:8px;text-decoration:none">
-▶ ASSISTIR TV KIDMAIS
+<p>
+<a class="btn" href="https://tvkidmais.com/" target="_blank">
+ABRIR SITE OFICIAL
 </a>
-
+</p>
 </section>
 
-<section style="background:#171717;color:white;padding:20px;margin:15px;border-radius:15px;text-align:center">
-  <h2>📺 ASSISTA AGORA</h2>
+<!-- PLAYER DE VÍDEOS -->
+<section>
+<h2>▶ MEUS VÍDEOS</h2>
 
-  <video id="player" controls playsinline
-    style="width:100%;border-radius:10px;background:black">
-  </video>
+<video id="player" controls playsinline
+style="width:100%;border-radius:10px;background:black">
+</video>
 
-  <p>Digite o link direto do seu vídeo MP4:</p>
+<p>Digite o link HTTPS direto do seu vídeo MP4:</p>
 
-  <input id="videoLink" type="url"
-    placeholder="Cole aqui o link MP4"
-    style="width:90%;padding:12px;border-radius:8px">
+<input id="videoLink" type="url"
+placeholder="Cole aqui o link MP4"
+style="width:90%;padding:12px;border-radius:8px">
 
-  <button onclick="assistirVideo()"
-    style="background:#00cc66;color:white;padding:14px;border:0;border-radius:10px;margin-top:12px;font-weight:bold">
-    ▶ PLAY - ASSISTIR
-  </button>
+<br>
 
-  <p id="mensagem"></p>
+<button onclick="assistirVideo()"
+style="background:#00cc66;color:white;padding:14px;border:0;border-radius:10px;margin-top:12px">
+▶ PLAY - ASSISTIR
+</button>
+
+<p id="mensagem"></p>
 </section>
 
-<script>
-function assistirVideo() {
-  const link = document.getElementById("videoLink").value.trim();
-  const player = document.getElementById("player");
-  const mensagem = document.getElementById("mensagem");
+<!-- GALERIA DE FILMES -->
+<section>
+<h2>🎬 NOSSA GALERIA DE FILMES</h2>
 
-  if (!link.startsWith("https://")) {
-    mensagem.textContent = "Digite um link HTTPS válido.";
-    return;
-  }
+<div class="grid">
 
-  player.src = link;
-  player.load();
-  player.play().catch(() => {
-    mensagem.textContent = "Toque no PLAY para iniciar o vídeo.";
-  });
-}
-</script>
-
-
-<script>
-function abrirFilme(link) {
-  const player = document.getElementById("player");
-
-  player.src = link;
-  player.load();
-  player.scrollIntoView({behavior:"smooth",block:"center"});
-
-  player.play().catch(() => {
-    alert("Toque no PLAY do vídeo para começar.");
-  });
-}
-</script>
-
-
-<section style="background:#171717;color:white;padding:20px;margin:15px;border-radius:15px">
-
-  <h2 style="text-align:center">🎬 NOSSA GALERIA DE FILMES</h2>
-
-  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px">
-
-    <div style="background:#292929;padding:10px;border-radius:12px;text-align:center">
-      <img src="capa_filme_01.jpg" alt="Big Buck Bunny" style="width:100%;height:180px;object-fit:cover;border-radius:8px">
-      <h3>Big Buck Bunny</h3>
-      <button onclick="abrirFilme('https://www.w3schools.com/html/mov_bbb.mp4')" style="background:#00cc66;color:white;border:0;padding:12px;border-radius:8px;width:100%;font-weight:bold">
-        ▶ ASSISTIR
-      </button>
-    </div>
-
-    <div style="background:#292929;padding:10px;border-radius:12px;text-align:center">
-      <img src="capa_filme_02.jpg" alt="Filme 02" style="width:100%;height:180px;object-fit:cover;border-radius:8px">
-      <h3>Filme 02</h3>
-      <p style="color:#00cc66">EM BREVE</p>
-    </div>
-
-    <div style="background:#292929;padding:10px;border-radius:12px;text-align:center">
-      <img src="capa_filme_03.jpg" alt="Filme 03" style="width:100%;height:180px;object-fit:cover;border-radius:8px">
-      <h3>Filme 03</h3>
-      <p style="color:#00cc66">EM BREVE</p>
-    </div>
-
-    <div style="background:#292929;padding:10px;border-radius:12px;text-align:center">
-      <img src="capa_filme_04.jpg" alt="Filme 04" style="width:100%;height:180px;object-fit:cover;border-radius:8px">
-      <h3>Filme 04</h3>
-      <p style="color:#00cc66">EM BREVE</p>
-    </div>
-
-  </div>
-</section>
-
-<section style="background:#171717;color:white;padding:20px;margin:15px;border-radius:15px">
-  <h2 style="text-align:center">📺 TV AO VIVO</h2>
-  <h3 style="text-align:center">TV Câmara</h3>
-
-  <div style="width:100%;aspect-ratio:16/9">
-    <iframe
-      src="https://www.camara.leg.br/tv/aovivo/embed"
-      title="TV Câmara ao vivo"
-      style="width:100%;height:100%;border:0;border-radius:10px"
-      allowfullscreen>
-    </iframe>
-  </div>
-</section>
-
-
-function abrirFilme(link) {
-  const player = document.getElementById("player");
-
-  player.src = link;
-  player.load();
-  player.scrollIntoView({behavior:"smooth",block:"center"});
-
-  player.play().catch(() => {
-    alert("Toque no PLAY do vídeo para começar.");
-  });
-}
-</script>
-
-<section style="background:#171717;color:white;padding:20px;margin:15px;border-radius:15px">
-<h2 style="text-align:center">🎬 FILMES</h2>
-<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:15px">
-<div style="background:#292929;padding:10px;border-radius:10px">
-<div style="height:130px;background:#34465e;display:grid;place-items:center;font-size:40px">🐰</div>
+<div class="filme">
+<img src="capa_filme_01.jpg" alt="Big Buck Bunny">
 <h3>Big Buck Bunny</h3>
-<button onclick="abrirFilme('https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4')" style="width:100%;padding:12px;background:#00cc66;color:white;border:0;border-radius:8px">▶ PLAY</button>
+<button onclick="abrirFilme('https://www.w3schools.com/html/mov_bbb.mp4')"
+style="background:#00cc66;color:white;border:0;padding:12px;border-radius:8px;width:100%">
+▶ ASSISTIR
+</button>
 </div>
-<div style="background:#292929;padding:10px;border-radius:10px">
-<div style="height:130px;background:#513044;display:grid;place-items:center;font-size:40px">🎬</div>
+
+<div class="filme">
+<img src="capa_filme_02.jpg" alt="Filme 02">
 <h3>Filme 02</h3>
-<p>Em breve</p>
+<p style="color:#00cc66">EM BREVE</p>
 </div>
+
+<div class="filme">
+<img src="capa_filme_03.jpg" alt="Filme 03">
+<h3>Filme 03</h3>
+<p style="color:#00cc66">EM BREVE</p>
+</div>
+
+<div class="filme">
+<img src="capa_filme_04.jpg" alt="Filme 04">
+<h3>Filme 04</h3>
+<p style="color:#00cc66">EM BREVE</p>
+</div>
+
 </div>
 </section>
+
+<footer>
+© 2026 Célio IPTV - Todos os direitos reservados
+</footer>
+
+<script>
+function assistirVideo(){
+const link=document.getElementById("videoLink").value.trim();
+if(!link.startsWith("https://")){
+document.getElementById("mensagem").textContent="Digite um link HTTPS válido.";
+return;
+}
+abrirFilme(link);
+}
+
+function abrirFilme(link){
+const player=document.getElementById("player");
+player.src=link;
+player.load();
+player.scrollIntoView({behavior:"smooth",block:"center"});
+player.play().catch(()=>{
+document.getElementById("mensagem").textContent="Toque no PLAY para iniciar.";
+});
+}
+</script>
 
 </body>
 </html>
